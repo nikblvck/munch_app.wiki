@@ -13,7 +13,7 @@ Munch is a loosely based Instagram clone dedicated to all things culinary.
 ## 2. Posts 
 
 - All users can view public posts 
-- Logged in users are able to create posts with up to 5 images and a caption (only 1 image required) 
+- Logged in users are able to create posts with an image, category and an optional caption  
 - Logged in users can edit and delete their own posts 
 
 ## 3. Comments 
@@ -25,4 +25,4 @@ Munch is a loosely based Instagram clone dedicated to all things culinary.
 - Logged in users can view categories 
 - Logged in users can add categories to their posts 
 - Logged in users can edit their post category 
-- Logged in users can delete their post category 
+
